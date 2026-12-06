@@ -18,3 +18,33 @@ cal(10,20,add)
 cal(10,20,sub)
 cal(10,20,mul)
 cal(10,20,div)
+
+
+
+let launchbroswer =function (browser){
+    console.log(`browser is : ${browser}`)
+    switch(browser.trim().toLowerCase()){
+        case 'chrome': 
+            console.log('launching chrome')
+            break;
+        case 'edge': 
+            console.log('launching edge')
+            break;
+        case 'firefox': 
+            console.log('launching firefox')
+            break;
+        case 'opera': 
+            console.log('launching opera')
+            break;
+        default:
+            console.log("Not a valid broswer")
+
+    }
+}
+ function launch(browsername,url, callback)
+ {
+    callback(browsername)
+    console.log("this is "+url+"...")
+ }
+
+launch('chrome','https://test.com', launchbroswer)
