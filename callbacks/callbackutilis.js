@@ -12,7 +12,7 @@ cal(10,20, add)
 cal(20,10, sub)
 
 
-let launchbroswer = (browser) => {
+let launchbroswer1 = (browser) => {
     console.log(`browser is : ${browser}`)
     switch(browser.trim().toLowerCase()){
         case 'chrome': 
